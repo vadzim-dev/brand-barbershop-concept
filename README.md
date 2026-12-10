@@ -1,24 +1,11 @@
-# BRAND Barbershop
+# brand-barbershop-concept
 
-Website for BRAND Barbershop, Al. Jerozolimskie 55, Warsaw.
+Website for a barbershop in Warsaw.
 
-## Features
+https://vadzim-dev.github.io/brand-barbershop-concept/
 
-- Price calculator: pick a barber, tick services, see the total and visit length
-- Hint when two services are cheaper together as a COMBO
-- Founder section with an expandable story
-- Rotating 5-star reviews from Booksy
-- Live "open now" status in Warsaw time, today's hours highlighted
-- Light and dark theme, three languages: Polish, English, Russian
-- Google Map that loads only after the visitor clicks
-- Privacy policy page, no cookies, no third-party requests on page load
-- Respects reduced motion settings
+You pick a barber and services, and the page counts the price and how long the visit will take. It also suggests a combo when that is cheaper, and shows whether the shop is open now. Available in Polish, English and Russian.
 
-## Stack
+Plain HTML, CSS and JavaScript. To run it, open `index.html` in a browser.
 
-Plain HTML, CSS and JavaScript. No build step, no backend. Fonts and photos are self-hosted in `assets/`.
-
-## Before going live
-
-- Remove `<meta name="robots" content="noindex, nofollow">` from both HTML files
-- Add the company's legal name and NIP to the privacy policy
+Still to do before it goes live: remove the `noindex` tags and add the company details to the privacy policy.
